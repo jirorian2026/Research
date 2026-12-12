@@ -1,0 +1,32 @@
+name: market-radio-decode
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'market-radio/**/*.b64'
+
+permissions:
+  contents: write
+
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 payloads into binary files
+        run: |
+          set -euo pipefail
+          find market-radio -name '*.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -d "$f" > "${f%.b64}"
+            rm "$f"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A market-radio
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Decode podcast assets (base64 -> binary)"
+            git push
+          fi
