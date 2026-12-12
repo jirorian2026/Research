@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>マーケットラジオ</title>
+    <link>https://jirorian2026.github.io/Research/market-radio/</link>
+    <language>ja</language>
+    <description>平日朝、前夜の米国市場（S&amp;P500・NASDAQ100・FANG+）の動向をDJ風に届ける音声ブリーフ。パーソナリティはDARUMA。</description>
+    <lastBuildDate>Sat, 12 Dec 2026 15:10:00 +0900</lastBuildDate>
+    <atom:link href="https://jirorian2026.github.io/Research/market-radio/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>DARUMA</itunes:author>
+    <itunes:owner>
+      <itunes:name>DARUMA</itunes:name>
+      <itunes:email>muse-ojisama@muse.ai</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://jirorian2026.github.io/Research/market-radio/cover.jpg" />
+    <itunes:category text="Business">
+      <itunes:category text="Investing" />
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <image>
+      <url>https://jirorian2026.github.io/Research/market-radio/cover.jpg</url>
+      <title>マーケットラジオ</title>
+      <link>https://jirorian2026.github.io/Research/market-radio/</link>
+    </image>
+    <item>
+      <title>第0回：マーケットラジオへようこそ</title>
+      <description>マーケットラジオの紹介エピソード。平日朝、前夜の米国市場の動きをDJ風にお届けする音声ブリーフの案内です。</description>
+      <pubDate>Sat, 12 Dec 2026 14:30:02 +0900</pubDate>
+      <enclosure url="https://jirorian2026.github.io/Research/market-radio/episodes/2026-12-12-ep0.mp3" length="569982" type="audio/mpeg" />
+      <guid isPermaLink="false">market-radio-2026-12-12-ep0</guid>
+      <itunes:duration>0:34</itunes:duration>
+      <itunes:episode>0</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
