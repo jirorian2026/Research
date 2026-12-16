@@ -8,7 +8,7 @@
     <link>https://jirorian2026.github.io/Research/market-radio/</link>
     <language>ja</language>
     <description>平日朝、前夜の米国市場（S&amp;P500・NASDAQ100・FANG+）の動向をDJ風に届ける音声ブリーフ。パーソナリティはDARUMA。</description>
-    <lastBuildDate>Tue, 15 Dec 2026 10:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0900</lastBuildDate>
     <atom:link href="https://jirorian2026.github.io/Research/market-radio/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>DARUMA</itunes:author>
     <itunes:owner>
@@ -26,6 +26,15 @@
       <title>マーケットラジオ</title>
       <link>https://jirorian2026.github.io/Research/market-radio/</link>
     </image>
+    <item>
+      <title>マーケットラジオ 2026年12月16日</title>
+      <description>対象セッションは2026年12月15日火曜日。S&amp;P500はマイナス1.30%、NASDAQ100はマイナス0.86%、FANG+はマイナス0.84%とそろって下落。上昇トップはパランティア（プラス1.18%）、下落トップはエヌビディア（マイナス3.56%）。注目話題はコア生産者物価の上振れと来年1月の利上げ観測の高まりです。</description>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0900</pubDate>
+      <enclosure url="https://jirorian2026.github.io/Research/market-radio/episodes/2026-12-16.mp3" length="1190372" type="audio/mpeg" />
+      <guid isPermaLink="false">market-radio-2026-12-16</guid>
+      <itunes:duration>1:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>マーケットラジオ 2026年12月15日</title>
       <description>対象セッションは2026年12月14日月曜日。S&amp;P500はマイナス1.15%、NASDAQ100はマイナス1.37%、FANG+はマイナス2.06%とそろって下落。上昇トップはアマゾン（プラス0.35%）、下落トップはメタ（マイナス4.10%）。注目話題はICEが開始したマイクロNYSE指数先物です。</description>
