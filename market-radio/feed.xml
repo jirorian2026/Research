@@ -4,11 +4,11 @@
   xmlns:atom="http://www.w3.org/2005/Atom"
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>マーケットラジオ</title>
+    <title>ピピリトのマーケットラジオ</title>
     <link>https://jirorian2026.github.io/Research/market-radio/</link>
     <language>ja</language>
     <description>平日朝、前夜の米国市場（S&amp;P500・NASDAQ100・FANG+）の動向をDJ風に届ける音声ブリーフ。パーソナリティはDARUMA。</description>
-    <lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:23:46 +0900</lastBuildDate>
     <atom:link href="https://jirorian2026.github.io/Research/market-radio/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>DARUMA</itunes:author>
     <itunes:owner>
@@ -23,7 +23,7 @@
     <itunes:type>episodic</itunes:type>
     <image>
       <url>https://jirorian2026.github.io/Research/market-radio/cover.jpg</url>
-      <title>マーケットラジオ</title>
+      <title>ピピリトのマーケットラジオ</title>
       <link>https://jirorian2026.github.io/Research/market-radio/</link>
     </image>
     <item>
