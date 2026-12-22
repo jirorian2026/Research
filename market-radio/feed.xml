@@ -8,7 +8,7 @@
     <link>https://jirorian2026.github.io/Research/market-radio/</link>
     <language>ja</language>
     <description>平日朝、前夜の米国市場（S&amp;P500・NASDAQ100・FANG+）の動向をDJ風に届ける音声ブリーフ。パーソナリティはDARUMA。</description>
-    <lastBuildDate>Mon, 21 Dec 2026 11:23:46 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:02:00 +0900</lastBuildDate>
     <atom:link href="https://jirorian2026.github.io/Research/market-radio/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>DARUMA</itunes:author>
     <itunes:owner>
@@ -26,6 +26,15 @@
       <title>ピピリトのマーケットラジオ</title>
       <link>https://jirorian2026.github.io/Research/market-radio/</link>
     </image>
+    <item>
+      <title>ピピリトのマーケットラジオ 2026年12月22日</title>
+      <description>対象セッションは2026年12月21日月曜日。S&amp;P500はプラス0.66%、NASDAQ100はプラス0.26%、FANG+はプラス1.43%とそろって上昇。上昇トップはアルファベット（プラス2.72%）、下落トップはマイクロン（マイナス0.79%）。注目話題はナスダック100の入れ替え初日です。</description>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0900</pubDate>
+      <enclosure url="https://jirorian2026.github.io/Research/market-radio/episodes/2026-12-22.mp3" length="1100132" type="audio/mpeg" />
+      <guid isPermaLink="false">market-radio-2026-12-22</guid>
+      <itunes:duration>1:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>マーケットラジオ 2026年12月21日</title>
       <description>対象セッションは2026年12月18日金曜日。S&amp;P500はプラス1.46%、NASDAQ100はプラス1.53%、FANG+はプラス1.34%とそろって上昇。上昇トップはパランティア（プラス4.86%）、下落トップはマイクロン（マイナス6.22%）。注目話題は過去最大約7.6兆ドルのオプション満期とナスダック100の指数入れ替えです。</description>
